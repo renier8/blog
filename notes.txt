@@ -1,0 +1,29 @@
+CHAPTER 1
+python3 -m venv venv (create virtual env named venv)
+source venv/bin/activate (activate virtual env)
+pip install Flask 
+The application will exist in a package. 
+In Python, a subdirectory that includes a __init__.py 
+file is considered a package, and can be imported.
+pip install python-dotenv (register enviroment variables in file .flaskenv)
+
+CHAPTER 2
+Use base template for general structure
+of website.
+
+CHAPTER 3
+pip install flask-wtf
+config.py ( use python class to store config variables)
+{{ form.hidden_tag() }} (add to forms in html to secure)
+
+CHAPTER 4
+pip install flask-sqlalchemy
+pip install flask-migrate
+
+flask db init (create migration repo)
+flask db migrate -m "users table" (create migration script)
+flask db upgrade (do the upgrade)
+
+CHAPTER 5
+pip install flask-login
+pip install email-validator
